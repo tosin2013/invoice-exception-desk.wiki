@@ -1,27 +1,21 @@
 # Invoice Exception Desk: a Spec Kit learning guide
 
-Welcome! This wiki has two goals:
+> **📘 The guide has moved to its own site: [tosin2013.github.io/invoice-exception-desk](https://tosin2013.github.io/invoice-exception-desk/)**
+> The site is now the main home. This wiki stays as a short index, and older drafts live here until they move over.
 
-1. **A developer guide** to [GitHub Spec Kit](https://github.com/github/spec-kit), the open source toolkit that walks an AI coding agent through *spec → plan → tasks → implement* instead of "just write some code."
-2. **A real worked example**, built step by step from simple to complex.
+Welcome! This is a friendly, hands-on guide to [GitHub Spec Kit](https://github.com/github/spec-kit). It follows one real example, the **Invoice Exception Desk**, from simple to complex, and it's written while learning, so the confusing bits are written down too.
 
-It's being written **while learning**, so you'll see the rough edges and the mistakes, and the lessons that came out of them.
+## Start here (on the site)
 
-## Level map
+- [Home: should I use SDD, and where are you in your project?](https://tosin2013.github.io/invoice-exception-desk/)
+- [L1: Setup](https://tosin2013.github.io/invoice-exception-desk/L1-setup.html)
+- L0, and L2 to L4: *coming soon to the site*
 
-| Level | Page | What you'll do |
-|---|---|---|
-| **L1 Setup** | [[L1 Setup\|L1-Setup]] | Install the `specify` CLI, connect an agent (e.g. OpenCode), write a constitution |
-| **L2 First feature** | *coming soon* | Take one small feature through specify → plan → tasks → implement |
-| **L3 Real project** | *coming soon* (see [[R0 Results and Lessons\|R0-Results-and-Lessons]] for the first phase) | Build the Invoice Exception Desk across several phases |
-| **L4 Maintenance** | *coming soon* | Evolve specs, fix bugs, keep everything in sync over time |
+## Wiki pages (moving to the site over time)
 
-## A note on the business case
-
-The "Invoice Exception Desk" (flagging overdue, duplicate, and invalid invoices) is here **only to ground the example**. It gives us realistic edge cases to write specs and tests against. This isn't a product, and it isn't accounting or tax advice.
-
-## Pages
-
-- [[L1 Setup|L1-Setup]]
+- [[L1 Setup|L1-Setup]] *(the site version is newer)*
 - [[R0 Results and Lessons|R0-Results-and-Lessons]]
+- [[Multi-Agent Workflow|Multi-Agent-Workflow]]
 - [[Agent Integrations vs Extensions|Agent-Integrations-vs-Extensions]]
+
+*The Invoice Exception Desk is here only to ground the example. It isn't a product, and it isn't accounting or tax advice.*
