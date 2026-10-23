@@ -11,7 +11,8 @@ Welcome! This is a friendly, hands-on guide to [GitHub Spec Kit](https://github.
 - [L1: Setup](https://tosin2013.github.io/invoice-exception-desk/L1-setup.html)
 - [L0: Start from an existing repo](https://tosin2013.github.io/invoice-exception-desk/L0-existing-repo.html)
 - [L2: First feature, end to end](https://tosin2013.github.io/invoice-exception-desk/L2-first-feature.html)
-- L3 and L4: *paused pending review*
+- L3: Invoice Exception Desk walkthrough: *in review ([PR #4](https://github.com/tosin2013/invoice-exception-desk/pull/4))*
+- L4: *paused pending review*
 
 ## Wiki pages (moving to the site over time)
 
