@@ -17,6 +17,9 @@ Welcome! This is a friendly, hands-on guide to [GitHub Spec Kit](https://github.
 - [L4.5: Upgrading Spec Kit itself](https://tosin2013.github.io/invoice-exception-desk/L45-speckit-upgrade.html)
 - [L5: Letting an agent loop run unattended](https://tosin2013.github.io/invoice-exception-desk/L5-agent-loop.html)
 - [L6: From an approved issue to a PR you can trust](https://tosin2013.github.io/invoice-exception-desk/L6-issue-to-pr.html)
+- [L7: CI is the grader](https://tosin2013.github.io/invoice-exception-desk/L7-ci-grader.html)
+- [L8: Dependabot, graded like everyone else](https://tosin2013.github.io/invoice-exception-desk/L8-dependabot.html)
+- [PLAYBOOK: the wrap-up](https://tosin2013.github.io/invoice-exception-desk/PLAYBOOK.html)
 
 ## Wiki pages (moving to the site over time)
 
