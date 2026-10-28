@@ -8,11 +8,15 @@ Welcome! This is a friendly, hands-on guide to [GitHub Spec Kit](https://github.
 ## Start here (on the site)
 
 - [Home: should I use SDD, and where are you in your project?](https://tosin2013.github.io/invoice-exception-desk/)
-- [L1: Setup](https://tosin2013.github.io/invoice-exception-desk/L1-setup.html)
 - [L0: Start from an existing repo](https://tosin2013.github.io/invoice-exception-desk/L0-existing-repo.html)
+- [L1: Setup](https://tosin2013.github.io/invoice-exception-desk/L1-setup.html)
 - [L2: First feature, end to end](https://tosin2013.github.io/invoice-exception-desk/L2-first-feature.html)
 - [L3: Invoice Exception Desk walkthrough](https://tosin2013.github.io/invoice-exception-desk/L3-invoice-desk.html)
-- L4: *paused pending review*
+- [L3.5: Handing work between coding agents](https://tosin2013.github.io/invoice-exception-desk/L35-agent-handoff.html)
+- [L4: Changing a spec after code exists](https://tosin2013.github.io/invoice-exception-desk/L4-maintenance.html)
+- [L4.5: Upgrading Spec Kit itself](https://tosin2013.github.io/invoice-exception-desk/L45-speckit-upgrade.html)
+- [L5: Letting an agent loop run unattended](https://tosin2013.github.io/invoice-exception-desk/L5-agent-loop.html)
+- [L6: From an approved issue to a PR you can trust](https://tosin2013.github.io/invoice-exception-desk/L6-issue-to-pr.html)
 
 ## Wiki pages (moving to the site over time)
 

@@ -23,7 +23,7 @@ Spec Kit's main files, called **artifacts**, are plain Markdown:
 - `plan.md`: how you'll build it
 - `tasks.md`: the step-by-step checklist
 
-These files **don't belong to any one agent**. Any agent (or person) can read and edit them. Each agent only adds its *own* folder of commands or skills. For example, according to the [Spec Kit integrations reference](https://github.github.io/spec-kit/reference/integrations.html):
+These files **don't belong to any one agent**. Any agent (or person) can read and edit them. Each agent only adds its *own* folder of commands or skills. For example, according to the [Spec Kit integrations reference](https://github.github.io/spec-kit/integrations/):
 
 | Agent | Folder it adds (typical) |
 |---|---|
@@ -87,3 +87,5 @@ A small, safe way to practise:
 4. Check the results against an answer key the builder never saw.
 
 Compare the token use and the number of fixes with doing everything on one strong model. That tells you whether the split is worth it for you.
+
+For a real two-agent handoff on this project, see [L3.5: Handing work between coding agents](https://tosin2013.github.io/invoice-exception-desk/L35-agent-handoff.html) on the guide site.
